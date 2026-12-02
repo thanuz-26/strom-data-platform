@@ -7,7 +7,9 @@ name = "strom-ingest"
 version = "0.1.0"
 description = "Ingestion code for the German electricity market data platform (SMARD + weather)"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+  "requests>=2.32",
+]
 
 [project.optional-dependencies]
 dev = [
