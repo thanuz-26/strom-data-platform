@@ -9,6 +9,8 @@ description = "Ingestion code for the German electricity market data platform (S
 requires-python = ">=3.12"
 dependencies = [
   "requests>=2.32",
+  "tzdata",
+  "google-cloud-storage>=2.18",
 ]
 
 [project.optional-dependencies]
